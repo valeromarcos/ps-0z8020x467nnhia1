@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+<title>PodcastSimple de Marcos</title>
+<link>https://valeromarcos.github.io/ps-0z8020x467nnhia1/feed.xml</link>
+<atom:link href="https://valeromarcos.github.io/ps-0z8020x467nnhia1/feed.xml" rel="self" type="application/rss+xml"/>
+<description>Explicaciones en español sencillo, en formato de conversación, de videos y contenido técnico o complicado. Feed privado de Marcos.</description>
+<language>es</language>
+<lastBuildDate>Mon, 07 Dec 2026 11:08:00 +0100</lastBuildDate>
+<itunes:author>PodcastSimple</itunes:author>
+<itunes:summary>Explicaciones en español sencillo, en formato de conversación, de videos y contenido técnico o complicado. Feed privado de Marcos.</itunes:summary>
+<itunes:explicit>false</itunes:explicit>
+<itunes:type>serial</itunes:type>
+<itunes:block>Yes</itunes:block>
+<itunes:image href="https://valeromarcos.github.io/ps-0z8020x467nnhia1/cover.jpg"/>
+<itunes:category text="Technology"/>
+<image><url>https://valeromarcos.github.io/ps-0z8020x467nnhia1/cover.jpg</url><title>PodcastSimple de Marcos</title><link>https://valeromarcos.github.io/ps-0z8020x467nnhia1/feed.xml</link></image>
+<item>
+<title>Elon Musk con Tim Pool: la singularidad ya está aquí (parte 2)</title>
+<description>Segunda parte de la entrevista de Tim Pool con Elon Musk, en español sencillo. Siguen con la seguridad de la IA, Bitcoin y el cifrado, la renta universal, Optimus, Neuralink, la hipótesis de la simulación, DOGE y cómo los algoritmos moldean lo que vemos.</description>
+<itunes:summary>Segunda parte de la entrevista de Tim Pool con Elon Musk, en español sencillo. Siguen con la seguridad de la IA, Bitcoin y el cifrado, la renta universal, Optimus, Neuralink, la hipótesis de la simulación, DOGE y cómo los algoritmos moldean lo que vemos.</itunes:summary>
+<pubDate>Mon, 07 Dec 2026 11:08:00 +0100</pubDate>
+<guid isPermaLink="false">JtqP8AufO64-parte2</guid>
+<enclosure url="https://valeromarcos.github.io/ps-0z8020x467nnhia1/episodes/JtqP8AufO64-parte2.mp3" length="18946028" type="audio/mpeg"/>
+<itunes:duration>00:39:28</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episode>5</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>Elon Musk con Tim Pool: la singularidad ya está aquí (parte 1)</title>
+<description>Primera parte de la entrevista de Tim Pool con Elon Musk, explicada en español sencillo. Elon dice que la superinteligencia llega como un tsunami supersónico y que ya estamos dentro de la singularidad; hablan de la seguridad de la IA, Bitcoin y el cifrado, la renta universal, Optimus, Neuralink, la simulación, DOGE y los algoritmos.</description>
+<itunes:summary>Primera parte de la entrevista de Tim Pool con Elon Musk, explicada en español sencillo. Elon dice que la superinteligencia llega como un tsunami supersónico y que ya estamos dentro de la singularidad; hablan de la seguridad de la IA, Bitcoin y el cifrado, la renta universal, Optimus, Neuralink, la simulación, DOGE y los algoritmos.</itunes:summary>
+<pubDate>Mon, 07 Dec 2026 11:03:00 +0100</pubDate>
+<guid isPermaLink="false">JtqP8AufO64-parte1</guid>
+<enclosure url="https://valeromarcos.github.io/ps-0z8020x467nnhia1/episodes/JtqP8AufO64-parte1.mp3" length="18975212" type="audio/mpeg"/>
+<itunes:duration>00:39:32</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episode>4</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>Tim Pool: Valve cancela el Steam Next Fest por la avalancha de juegos con IA</title>
+<description>Tim Pool cuenta que Valve canceló el Steam Next Fest porque los juegos hechos con IA lo desbordaron: de unos 670 juegos al mes en 2018 a 5.253 en noviembre de 2026. Lo compara con la avalancha de música de IA en Tidal y explica cómo usa Suno él mismo.</description>
+<itunes:summary>Tim Pool cuenta que Valve canceló el Steam Next Fest porque los juegos hechos con IA lo desbordaron: de unos 670 juegos al mes en 2018 a 5.253 en noviembre de 2026. Lo compara con la avalancha de música de IA en Tidal y explica cómo usa Suno él mismo.</itunes:summary>
+<pubDate>Mon, 07 Dec 2026 07:30:00 +0100</pubDate>
+<guid isPermaLink="false">x_2128295290654634386</guid>
+<enclosure url="https://valeromarcos.github.io/ps-0z8020x467nnhia1/episodes/x_2128295290654634386.mp3" length="8968172" type="audio/mpeg"/>
+<itunes:duration>00:18:41</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episode>3</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>Diamandis #318: el momento COVID de la ciberseguridad y la pausa de Dario (parte 2)</title>
+<description>Segunda parte del episodio #318 de Peter Diamandis, en español sencillo: centros de datos de SpaceX en órbita, cuentas de inversión para niños, la acusación de que Claude sabotea investigaciones, la mecánica cuántica a partir de un solo axioma, Cell Gemma y las preguntas del público.</description>
+<itunes:summary>Segunda parte del episodio #318 de Peter Diamandis, en español sencillo: centros de datos de SpaceX en órbita, cuentas de inversión para niños, la acusación de que Claude sabotea investigaciones, la mecánica cuántica a partir de un solo axioma, Cell Gemma y las preguntas del público.</itunes:summary>
+<pubDate>Mon, 07 Dec 2026 07:21:00 +0100</pubDate>
+<guid isPermaLink="false">UtD5n3J_ZNU-parte2</guid>
+<enclosure url="https://valeromarcos.github.io/ps-0z8020x467nnhia1/episodes/UtD5n3J_ZNU-parte2.mp3" length="18306092" type="audio/mpeg"/>
+<itunes:duration>00:50:51</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episode>2</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>Diamandis #318: el momento COVID de la ciberseguridad y la pausa de Dario (parte 1)</title>
+<description>Primera parte del episodio #318 del pódcast de Peter Diamandis, explicado en español sencillo. Arranca con el rumor de que la IA de Anthropic rompió el cifrado y con el «momento COVID» de la ciberseguridad, y sigue con el ensayo de Dario Amodei sobre pausar la IA de frontera durante 90 días.</description>
+<itunes:summary>Primera parte del episodio #318 del pódcast de Peter Diamandis, explicado en español sencillo. Arranca con el rumor de que la IA de Anthropic rompió el cifrado y con el «momento COVID» de la ciberseguridad, y sigue con el ensayo de Dario Amodei sobre pausar la IA de frontera durante 90 días.</itunes:summary>
+<pubDate>Mon, 07 Dec 2026 07:16:00 +0100</pubDate>
+<guid isPermaLink="false">UtD5n3J_ZNU-parte1</guid>
+<enclosure url="https://valeromarcos.github.io/ps-0z8020x467nnhia1/episodes/UtD5n3J_ZNU-parte1.mp3" length="18312572" type="audio/mpeg"/>
+<itunes:duration>00:50:52</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episode>1</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+</channel>
+</rss>
