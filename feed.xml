@@ -6,7 +6,7 @@
 <atom:link href="https://valeromarcos.github.io/ps-0z8020x467nnhia1/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Explicaciones en español sencillo, en formato de conversación, de videos y contenido técnico o complicado. Feed privado de Marcos.</description>
 <language>es</language>
-<lastBuildDate>Wed, 09 Dec 2026 15:30:00 +0100</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 20:45:00 +0100</lastBuildDate>
 <itunes:author>PodcastSimple</itunes:author>
 <itunes:summary>Explicaciones en español sencillo, en formato de conversación, de videos y contenido técnico o complicado. Feed privado de Marcos.</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,18 @@
 <itunes:image href="https://valeromarcos.github.io/ps-0z8020x467nnhia1/cover.jpg"/>
 <itunes:category text="Technology"/>
 <image><url>https://valeromarcos.github.io/ps-0z8020x467nnhia1/cover.jpg</url><title>PodcastSimple de Marcos</title><link>https://valeromarcos.github.io/ps-0z8020x467nnhia1/feed.xml</link></image>
+<item>
+<title>Rhonda Patrick: cómo reducir los daños del alcohol, si decides beber</title>
+<description>Clip de FoundMyFitness con la doctora Rhonda Patrick: cuántas bebidas serían lo más seguro según ella, cómo cuidar el sueño y la resaca, qué suplementos son especulativos, qué no mezclar con alcohol y por qué el ejercicio importa. Son afirmaciones de la doctora, no consejo médico.</description>
+<itunes:summary>Clip de FoundMyFitness con la doctora Rhonda Patrick: cuántas bebidas serían lo más seguro según ella, cómo cuidar el sueño y la resaca, qué suplementos son especulativos, qué no mezclar con alcohol y por qué el ejercicio importa. Son afirmaciones de la doctora, no consejo médico.</itunes:summary>
+<pubDate>Wed, 09 Dec 2026 20:45:00 +0100</pubDate>
+<guid isPermaLink="false">aUWPQKzp4VM</guid>
+<enclosure url="https://valeromarcos.github.io/ps-0z8020x467nnhia1/episodes/aUWPQKzp4VM.mp3" length="6246572" type="audio/mpeg"/>
+<itunes:duration>00:13:01</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episode>8</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>SpaceX en bolsa: el director financiero habla de Tesla, Starship y centros de datos en órbita</title>
 <description>Entrevista de 35 minutos con Bret Johnsen, director financiero de SpaceX, en el Wells Fargo TMT Summit 2026: el fin de las conversaciones con Tesla, la captura de la Starship, torres y Starbase Luisiana, cómputo para IA, Starlink V3 y la red móvil. Todo son afirmaciones del directivo, no verificadas.</description>
