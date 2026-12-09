@@ -6,7 +6,7 @@
 <atom:link href="https://valeromarcos.github.io/ps-0z8020x467nnhia1/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Explicaciones en español sencillo, en formato de conversación, de videos y contenido técnico o complicado. Feed privado de Marcos.</description>
 <language>es</language>
-<lastBuildDate>Mon, 07 Dec 2026 12:02:00 +0100</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 15:30:00 +0100</lastBuildDate>
 <itunes:author>PodcastSimple</itunes:author>
 <itunes:summary>Explicaciones en español sencillo, en formato de conversación, de videos y contenido técnico o complicado. Feed privado de Marcos.</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,18 @@
 <itunes:image href="https://valeromarcos.github.io/ps-0z8020x467nnhia1/cover.jpg"/>
 <itunes:category text="Technology"/>
 <image><url>https://valeromarcos.github.io/ps-0z8020x467nnhia1/cover.jpg</url><title>PodcastSimple de Marcos</title><link>https://valeromarcos.github.io/ps-0z8020x467nnhia1/feed.xml</link></image>
+<item>
+<title>SpaceX en bolsa: el director financiero habla de Tesla, Starship y centros de datos en órbita</title>
+<description>Entrevista de 35 minutos con Bret Johnsen, director financiero de SpaceX, en el Wells Fargo TMT Summit 2026: el fin de las conversaciones con Tesla, la captura de la Starship, torres y Starbase Luisiana, cómputo para IA, Starlink V3 y la red móvil. Todo son afirmaciones del directivo, no verificadas.</description>
+<itunes:summary>Entrevista de 35 minutos con Bret Johnsen, director financiero de SpaceX, en el Wells Fargo TMT Summit 2026: el fin de las conversaciones con Tesla, la captura de la Starship, torres y Starbase Luisiana, cómputo para IA, Starlink V3 y la red móvil. Todo son afirmaciones del directivo, no verificadas.</itunes:summary>
+<pubDate>Wed, 09 Dec 2026 15:30:00 +0100</pubDate>
+<guid isPermaLink="false">x_2130472336487031143</guid>
+<enclosure url="https://valeromarcos.github.io/ps-0z8020x467nnhia1/episodes/x_2130472336487031143.mp3" length="16526252" type="audio/mpeg"/>
+<itunes:duration>00:34:26</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episode>7</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>InvestAnswers: La gran rotación, asignaciones y comprobaciones de la realidad</title>
 <description>Directo de domingo del canal InvestAnswers: el presentador responde preguntas de su comunidad sobre cuánto Bitcoin tener, Solana, ciberseguridad, Tesla, Optimus, SpaceX y el trading 23/5. Todo son opiniones y cifras del presentador, no consejo financiero.</description>
