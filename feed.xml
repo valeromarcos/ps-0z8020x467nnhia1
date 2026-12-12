@@ -6,7 +6,7 @@
 <atom:link href="https://valeromarcos.github.io/ps-0z8020x467nnhia1/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Explicaciones en español sencillo, en formato de conversación, de videos y contenido técnico o complicado. Feed privado de Marcos.</description>
 <language>es</language>
-<lastBuildDate>Wed, 09 Dec 2026 20:45:00 +0100</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 13:21:47 +0100</lastBuildDate>
 <itunes:author>PodcastSimple</itunes:author>
 <itunes:summary>Explicaciones en español sencillo, en formato de conversación, de videos y contenido técnico o complicado. Feed privado de Marcos.</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,60 @@
 <itunes:image href="https://valeromarcos.github.io/ps-0z8020x467nnhia1/cover.jpg"/>
 <itunes:category text="Technology"/>
 <image><url>https://valeromarcos.github.io/ps-0z8020x467nnhia1/cover.jpg</url><title>PodcastSimple de Marcos</title><link>https://valeromarcos.github.io/ps-0z8020x467nnhia1/feed.xml</link></image>
+<item>
+<title>Resumen diario — Sábado 12 de diciembre de 2026</title>
+<description>Los demócratas presionan a Trump por Venezuela, el Supremo frena el TPS, nuevos radares en Málaga y salidas de unos 197 millones en los ETF de Bitcoin.
+
+0:00 El tiempo
+0:30 La Ceiba
+0:33 Demócratas presionan a Trump
+1:05 España y las sanciones a Delcy
+1:22 Préstamo del Tesoro y dinero del petróleo
+1:43 Presos, muertes y el sismo
+1:55 TPS: el Supremo frena la protección
+2:06 Cuba en la mira
+2:19 El comentario de Ramón Muchacho
+2:47 Del resto del mundo
+3:03 Málaga
+3:04 Nuevos radares de semáforo en rojo
+3:11 El metro al Hospital Civil en 2030
+3:15 Málaga pasa de 600.000 habitantes
+3:21 Iberia sube el tope Madrid–Málaga
+3:28 Suben los homicidios
+3:35 Supersábado de vacunación
+3:41 Bitcoin
+4:01 Inteligencia artificial
+4:19 Tus bots</description>
+<itunes:summary>Los demócratas presionan a Trump por Venezuela, el Supremo frena el TPS, nuevos radares en Málaga y salidas de unos 197 millones en los ETF de Bitcoin.
+
+0:00 El tiempo
+0:30 La Ceiba
+0:33 Demócratas presionan a Trump
+1:05 España y las sanciones a Delcy
+1:22 Préstamo del Tesoro y dinero del petróleo
+1:43 Presos, muertes y el sismo
+1:55 TPS: el Supremo frena la protección
+2:06 Cuba en la mira
+2:19 El comentario de Ramón Muchacho
+2:47 Del resto del mundo
+3:03 Málaga
+3:04 Nuevos radares de semáforo en rojo
+3:11 El metro al Hospital Civil en 2030
+3:15 Málaga pasa de 600.000 habitantes
+3:21 Iberia sube el tope Madrid–Málaga
+3:28 Suben los homicidios
+3:35 Supersábado de vacunación
+3:41 Bitcoin
+4:01 Inteligencia artificial
+4:19 Tus bots</itunes:summary>
+<pubDate>Sat, 12 Dec 2026 13:21:47 +0100</pubDate>
+<guid isPermaLink="false">resumen-diario-20261212</guid>
+<enclosure url="https://valeromarcos.github.io/ps-0z8020x467nnhia1/episodes/resumen-diario-20261212.mp3" length="1661909" type="audio/mpeg"/>
+<itunes:duration>00:04:37</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episode>9</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>Rhonda Patrick: cómo reducir los daños del alcohol, si decides beber</title>
 <description>Clip de FoundMyFitness con la doctora Rhonda Patrick: cuántas bebidas serían lo más seguro según ella, cómo cuidar el sueño y la resaca, qué suplementos son especulativos, qué no mezclar con alcohol y por qué el ejercicio importa. Son afirmaciones de la doctora, no consejo médico.</description>
