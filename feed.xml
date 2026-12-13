@@ -6,7 +6,7 @@
 <atom:link href="https://valeromarcos.github.io/ps-0z8020x467nnhia1/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Explicaciones en español sencillo, en formato de conversación, de videos y contenido técnico o complicado. Feed privado de Marcos.</description>
 <language>es</language>
-<lastBuildDate>Sun, 13 Dec 2026 15:14:04 +0100</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 16:40:00 +0100</lastBuildDate>
 <itunes:author>PodcastSimple</itunes:author>
 <itunes:summary>Explicaciones en español sencillo, en formato de conversación, de videos y contenido técnico o complicado. Feed privado de Marcos.</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,18 @@
 <itunes:image href="https://valeromarcos.github.io/ps-0z8020x467nnhia1/cover.jpg"/>
 <itunes:category text="Technology"/>
 <image><url>https://valeromarcos.github.io/ps-0z8020x467nnhia1/cover.jpg</url><title>PodcastSimple de Marcos</title><link>https://valeromarcos.github.io/ps-0z8020x467nnhia1/feed.xml</link></image>
+<item>
+<title>Arthur Hayes: más dolor en los mercados antes de que la Fed vuelva a imprimir dinero</title>
+<description>Entrevista de The Wolf Of All Streets con Arthur Hayes: el miedo cuántico y de IA, por qué cree que la Fed tendrá que imprimir dinero si la IA se rompe, su plan de esperar con la cartera plana y sus apuestas en Zcash, Athena e Hyperliquid. Todo son opiniones y cifras de los hablantes, no consejo financiero.</description>
+<itunes:summary>Entrevista de The Wolf Of All Streets con Arthur Hayes: el miedo cuántico y de IA, por qué cree que la Fed tendrá que imprimir dinero si la IA se rompe, su plan de esperar con la cartera plana y sus apuestas en Zcash, Athena e Hyperliquid. Todo son opiniones y cifras de los hablantes, no consejo financiero.</itunes:summary>
+<pubDate>Sun, 13 Dec 2026 16:40:00 +0100</pubDate>
+<guid isPermaLink="false">RSP3y3i7Ozg</guid>
+<enclosure url="https://valeromarcos.github.io/ps-0z8020x467nnhia1/episodes/RSP3y3i7Ozg.mp3" length="18151292" type="audio/mpeg"/>
+<itunes:duration>00:50:25</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episode>11</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>Resumen diario — domingo 13 de diciembre de 2026</title>
 <description>Machado le garantiza a Rubio los contratos petroleros y Cayetana pone condiciones en Caracas; en Málaga anulan las multas de la ZBE; sin datos nuevos de los ETF de Bitcoin ni de The Innermost Loop.
