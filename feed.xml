@@ -6,7 +6,7 @@
 <atom:link href="https://valeromarcos.github.io/ps-0z8020x467nnhia1/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Explicaciones en español sencillo, en formato de conversación, de videos y contenido técnico o complicado. Feed privado de Marcos.</description>
 <language>es</language>
-<lastBuildDate>Sat, 12 Dec 2026 13:21:47 +0100</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 15:14:04 +0100</lastBuildDate>
 <itunes:author>PodcastSimple</itunes:author>
 <itunes:summary>Explicaciones en español sencillo, en formato de conversación, de videos y contenido técnico o complicado. Feed privado de Marcos.</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,54 @@
 <itunes:image href="https://valeromarcos.github.io/ps-0z8020x467nnhia1/cover.jpg"/>
 <itunes:category text="Technology"/>
 <image><url>https://valeromarcos.github.io/ps-0z8020x467nnhia1/cover.jpg</url><title>PodcastSimple de Marcos</title><link>https://valeromarcos.github.io/ps-0z8020x467nnhia1/feed.xml</link></image>
+<item>
+<title>Resumen diario — domingo 13 de diciembre de 2026</title>
+<description>Machado le garantiza a Rubio los contratos petroleros y Cayetana pone condiciones en Caracas; en Málaga anulan las multas de la ZBE; sin datos nuevos de los ETF de Bitcoin ni de The Innermost Loop.
+
+0:00 El tiempo
+0:33 La Ceiba
+0:36 Machado, el petróleo y las elecciones
+1:01 Cayetana Álvarez de Toledo en Caracas
+1:25 Presos y los trabajadores de Ferrominera
+1:46 Economía, partidos y diáspora
+2:15 Cuba y Nicaragua
+2:37 El comentario de La Ceiba
+2:56 Del resto del mundo
+3:28 Málaga
+3:29 Anulan las multas de la ZBE
+3:47 Dieciséis mil personas en zona inundable
+4:01 Metro hacia El Palo y Rincón
+4:07 Finca El Pato contra el proyecto de Nadal
+4:16 Bitcoin
+4:27 Inteligencia artificial
+4:35 Tus bots</description>
+<itunes:summary>Machado le garantiza a Rubio los contratos petroleros y Cayetana pone condiciones en Caracas; en Málaga anulan las multas de la ZBE; sin datos nuevos de los ETF de Bitcoin ni de The Innermost Loop.
+
+0:00 El tiempo
+0:33 La Ceiba
+0:36 Machado, el petróleo y las elecciones
+1:01 Cayetana Álvarez de Toledo en Caracas
+1:25 Presos y los trabajadores de Ferrominera
+1:46 Economía, partidos y diáspora
+2:15 Cuba y Nicaragua
+2:37 El comentario de La Ceiba
+2:56 Del resto del mundo
+3:28 Málaga
+3:29 Anulan las multas de la ZBE
+3:47 Dieciséis mil personas en zona inundable
+4:01 Metro hacia El Palo y Rincón
+4:07 Finca El Pato contra el proyecto de Nadal
+4:16 Bitcoin
+4:27 Inteligencia artificial
+4:35 Tus bots</itunes:summary>
+<pubDate>Sun, 13 Dec 2026 15:14:04 +0100</pubDate>
+<guid isPermaLink="false">resumen-diario-20261213</guid>
+<enclosure url="https://valeromarcos.github.io/ps-0z8020x467nnhia1/episodes/resumen-diario-20261213.mp3" length="1776986" type="audio/mpeg"/>
+<itunes:duration>00:04:56</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episode>10</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>Resumen diario — Sábado 12 de diciembre de 2026</title>
 <description>Los demócratas presionan a Trump por Venezuela, el Supremo frena el TPS, nuevos radares en Málaga y salidas de unos 197 millones en los ETF de Bitcoin.
