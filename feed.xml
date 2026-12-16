@@ -6,7 +6,7 @@
 <atom:link href="https://valeromarcos.github.io/ps-0z8020x467nnhia1/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Explicaciones en español sencillo, en formato de conversación, de videos y contenido técnico o complicado. Feed privado de Marcos.</description>
 <language>es</language>
-<lastBuildDate>Tue, 15 Dec 2026 12:10:43 +0100</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 12:10:16 +0100</lastBuildDate>
 <itunes:author>PodcastSimple</itunes:author>
 <itunes:summary>Explicaciones en español sencillo, en formato de conversación, de videos y contenido técnico o complicado. Feed privado de Marcos.</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,48 @@
 <itunes:image href="https://valeromarcos.github.io/ps-0z8020x467nnhia1/cover.jpg"/>
 <itunes:category text="Technology"/>
 <image><url>https://valeromarcos.github.io/ps-0z8020x467nnhia1/cover.jpg</url><title>PodcastSimple de Marcos</title><link>https://valeromarcos.github.io/ps-0z8020x467nnhia1/feed.xml</link></image>
+<item>
+<title>Resumen diario — miércoles 16 de diciembre de 2026</title>
+<description>Ya salieron más de 200 presos con el indulto, pero sin lista ni boleta; el TSJA tumba la torre del Puerto de Málaga; los ETF de bitcoin pierden 251 M$ y la UE aprueba el FSD supervisado de Tesla.
+
+0:00 El tiempo
+0:36 La Ceiba
+0:41 Más de 200 excarcelados y dudas sobre los indultos
+1:24 Reacciones y negociación
+1:41 Presupuesto 2027 y choque con España
+2:06 El G20 y el mundo
+2:24 El comentario de La Ceiba
+2:43 Málaga
+2:44 El TSJA tumba la torre del Puerto
+3:04 Plenos de presupuestos y Smassa
+3:14 AVE, accidente y Copa
+3:31 Bitcoin
+4:04 Inteligencia artificial
+4:21 Tus bots</description>
+<itunes:summary>Ya salieron más de 200 presos con el indulto, pero sin lista ni boleta; el TSJA tumba la torre del Puerto de Málaga; los ETF de bitcoin pierden 251 M$ y la UE aprueba el FSD supervisado de Tesla.
+
+0:00 El tiempo
+0:36 La Ceiba
+0:41 Más de 200 excarcelados y dudas sobre los indultos
+1:24 Reacciones y negociación
+1:41 Presupuesto 2027 y choque con España
+2:06 El G20 y el mundo
+2:24 El comentario de La Ceiba
+2:43 Málaga
+2:44 El TSJA tumba la torre del Puerto
+3:04 Plenos de presupuestos y Smassa
+3:14 AVE, accidente y Copa
+3:31 Bitcoin
+4:04 Inteligencia artificial
+4:21 Tus bots</itunes:summary>
+<pubDate>Wed, 16 Dec 2026 12:10:16 +0100</pubDate>
+<guid isPermaLink="false">resumen-diario-20261216</guid>
+<enclosure url="https://valeromarcos.github.io/ps-0z8020x467nnhia1/episodes/resumen-diario-20261216.mp3" length="1700933" type="audio/mpeg"/>
+<itunes:duration>00:04:43</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episode>14</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>Resumen diario — martes 15 de diciembre de 2026</title>
 <description>Hoy: el indulto de Delcy a 1.200 personas y las primeras excarcelaciones, el AVE Málaga–Madrid que vuelve el jueves, salidas de 289 M$ en los ETF de bitcoin y un número nuevo de The Innermost Loop.
