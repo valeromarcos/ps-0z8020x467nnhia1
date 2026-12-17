@@ -6,7 +6,7 @@
 <atom:link href="https://valeromarcos.github.io/ps-0z8020x467nnhia1/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Explicaciones en español sencillo, en formato de conversación, de videos y contenido técnico o complicado. Feed privado de Marcos.</description>
 <language>es</language>
-<lastBuildDate>Wed, 16 Dec 2026 12:10:16 +0100</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 12:07:14 +0100</lastBuildDate>
 <itunes:author>PodcastSimple</itunes:author>
 <itunes:summary>Explicaciones en español sencillo, en formato de conversación, de videos y contenido técnico o complicado. Feed privado de Marcos.</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,48 @@
 <itunes:image href="https://valeromarcos.github.io/ps-0z8020x467nnhia1/cover.jpg"/>
 <itunes:category text="Technology"/>
 <image><url>https://valeromarcos.github.io/ps-0z8020x467nnhia1/cover.jpg</url><title>PodcastSimple de Marcos</title><link>https://valeromarcos.github.io/ps-0z8020x467nnhia1/feed.xml</link></image>
+<item>
+<title>Resumen diario — jueves 17 de diciembre de 2026</title>
+<description>Rubio dice que Edmundo ganó en 2024 y pide renovar el TSJ y el CNE antes de las elecciones; ya van 229 excarcelados; vuelve el AVE Málaga–Madrid y Maduro va hoy al tribunal de Nueva York.
+
+Índice:
+0:00 El tiempo
+0:39 La Ceiba
+0:47 Rubio: transición, TSJ, CNE y elecciones
+1:29 Indultos: ya van 229 excarcelados
+1:57 Sanciones de la UE, petróleo y Maduro en Nueva York
+2:22 El mundo y el comentario de La Ceiba
+2:50 Málaga
+2:51 Vuelve el AVE a Madrid
+3:10 Auditorio de la Música y virus respiratorios
+3:27 Paco López en el Málaga y un Goya malagueño
+3:38 Bitcoin
+3:46 Inteligencia artificial
+3:59 Tus bots</description>
+<itunes:summary>Rubio dice que Edmundo ganó en 2024 y pide renovar el TSJ y el CNE antes de las elecciones; ya van 229 excarcelados; vuelve el AVE Málaga–Madrid y Maduro va hoy al tribunal de Nueva York.
+
+Índice:
+0:00 El tiempo
+0:39 La Ceiba
+0:47 Rubio: transición, TSJ, CNE y elecciones
+1:29 Indultos: ya van 229 excarcelados
+1:57 Sanciones de la UE, petróleo y Maduro en Nueva York
+2:22 El mundo y el comentario de La Ceiba
+2:50 Málaga
+2:51 Vuelve el AVE a Madrid
+3:10 Auditorio de la Música y virus respiratorios
+3:27 Paco López en el Málaga y un Goya malagueño
+3:38 Bitcoin
+3:46 Inteligencia artificial
+3:59 Tus bots</itunes:summary>
+<pubDate>Thu, 17 Dec 2026 12:07:14 +0100</pubDate>
+<guid isPermaLink="false">resumen-diario-20261217</guid>
+<enclosure url="https://valeromarcos.github.io/ps-0z8020x467nnhia1/episodes/resumen-diario-20261217.mp3" length="1614726" type="audio/mpeg"/>
+<itunes:duration>00:04:29</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episode>15</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>Resumen diario — miércoles 16 de diciembre de 2026</title>
 <description>Ya salieron más de 200 presos con el indulto, pero sin lista ni boleta; el TSJA tumba la torre del Puerto de Málaga; los ETF de bitcoin pierden 251 M$ y la UE aprueba el FSD supervisado de Tesla.
