@@ -6,7 +6,7 @@
 <atom:link href="https://valeromarcos.github.io/ps-0z8020x467nnhia1/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Explicaciones en español sencillo, en formato de conversación, de videos y contenido técnico o complicado. Feed privado de Marcos.</description>
 <language>es</language>
-<lastBuildDate>Fri, 18 Dec 2026 12:05:24 +0100</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 12:06:21 +0100</lastBuildDate>
 <itunes:author>PodcastSimple</itunes:author>
 <itunes:summary>Explicaciones en español sencillo, en formato de conversación, de videos y contenido técnico o complicado. Feed privado de Marcos.</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,48 @@
 <itunes:image href="https://valeromarcos.github.io/ps-0z8020x467nnhia1/cover.jpg"/>
 <itunes:category text="Technology"/>
 <image><url>https://valeromarcos.github.io/ps-0z8020x467nnhia1/cover.jpg</url><title>PodcastSimple de Marcos</title><link>https://valeromarcos.github.io/ps-0z8020x467nnhia1/feed.xml</link></image>
+<item>
+<title>Resumen diario — sábado 19 de diciembre de 2026</title>
+<description>Sábado 19 de diciembre: el tiempo en tus cuatro ciudades, La Ceiba (inmunidad soberana de Delcy Rodríguez en EE. UU., lista de 1.007 indultados en Gaceta Oficial y el comentario de Ramón Muchacho), Málaga (aviso amarillo por la borrasca Diane, Operación Norrington y freno inmobiliario), flujos de ETF de Bitcoin del jueves según Mando Minutes, apuntes de IA y tus pendientes de hoy.
+
+Índice:
+0:00 El tiempo
+0:35 La Ceiba
+0:35 EE. UU. reconoce inmunidad soberana de Delcy Rodríguez
+1:00 Lista de 1.007 indultados en Gaceta Oficial
+1:45 CPI, España, economía y el mundo
+2:31 El comentario de La Ceiba
+2:55 Málaga
+2:55 Aviso amarillo por la borrasca Diane
+3:08 Operación Norrington, vivienda y El Palo
+3:42 Bitcoin
+3:42 Sexto día de salidas en ETF de Bitcoin
+4:19 Inteligencia artificial
+4:49 Tus bots</description>
+<itunes:summary>Sábado 19 de diciembre: el tiempo en tus cuatro ciudades, La Ceiba (inmunidad soberana de Delcy Rodríguez en EE. UU., lista de 1.007 indultados en Gaceta Oficial y el comentario de Ramón Muchacho), Málaga (aviso amarillo por la borrasca Diane, Operación Norrington y freno inmobiliario), flujos de ETF de Bitcoin del jueves según Mando Minutes, apuntes de IA y tus pendientes de hoy.
+
+Índice:
+0:00 El tiempo
+0:35 La Ceiba
+0:35 EE. UU. reconoce inmunidad soberana de Delcy Rodríguez
+1:00 Lista de 1.007 indultados en Gaceta Oficial
+1:45 CPI, España, economía y el mundo
+2:31 El comentario de La Ceiba
+2:55 Málaga
+2:55 Aviso amarillo por la borrasca Diane
+3:08 Operación Norrington, vivienda y El Palo
+3:42 Bitcoin
+3:42 Sexto día de salidas en ETF de Bitcoin
+4:19 Inteligencia artificial
+4:49 Tus bots</itunes:summary>
+<pubDate>Sat, 19 Dec 2026 12:06:21 +0100</pubDate>
+<guid isPermaLink="false">resumen-diario-20261219</guid>
+<enclosure url="https://valeromarcos.github.io/ps-0z8020x467nnhia1/episodes/resumen-diario-20261219.mp3" length="1994583" type="audio/mpeg"/>
+<itunes:duration>00:05:32</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episode>17</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>Resumen diario — viernes 18 de diciembre de 2026</title>
 <description>Hoy en tu resumen diario: tiempo en Caracas, Málaga, Miami y Madrid; órdenes de captura de la CPI contra Granko y Hernández Dala en La Ceiba; el TSJA anula la torre del puerto y llega la borrasca Diane a Málaga; flujos de ETF de Bitcoin y apunte de IA; y tus dos pendientes de hoy.
