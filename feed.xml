@@ -6,7 +6,7 @@
 <atom:link href="https://valeromarcos.github.io/ps-0z8020x467nnhia1/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Explicaciones en español sencillo, en formato de conversación, de videos y contenido técnico o complicado. Feed privado de Marcos.</description>
 <language>es</language>
-<lastBuildDate>Sat, 19 Dec 2026 12:06:21 +0100</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 12:10:15 +0100</lastBuildDate>
 <itunes:author>PodcastSimple</itunes:author>
 <itunes:summary>Explicaciones en español sencillo, en formato de conversación, de videos y contenido técnico o complicado. Feed privado de Marcos.</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,46 @@
 <itunes:image href="https://valeromarcos.github.io/ps-0z8020x467nnhia1/cover.jpg"/>
 <itunes:category text="Technology"/>
 <image><url>https://valeromarcos.github.io/ps-0z8020x467nnhia1/cover.jpg</url><title>PodcastSimple de Marcos</title><link>https://valeromarcos.github.io/ps-0z8020x467nnhia1/feed.xml</link></image>
+<item>
+<title>Resumen diario — domingo 20 de diciembre de 2026</title>
+<description>El tiempo en tus cuatro ciudades, La Ceiba (María Corina pide fecha para las presidenciales, los indultos selectivos y el comentario de Ramón Muchacho), Málaga (incendio en Héroe de Sostoa, AVE restablecido y deuda municipal), Bitcoin e IA sin número nuevo, y tus pendientes para mañana.
+
+Índice:
+0:00 El tiempo
+0:31 La Ceiba
+0:31 María Corina pide fecha para las presidenciales
+0:55 Indultos selectivos y los que quedaron fuera
+1:52 Economía, Cuba y el mundo
+2:30 El comentario de La Ceiba
+3:03 Málaga
+3:04 Incendio en Héroe de Sostoa
+3:18 AVE, deuda municipal y accidente en la A-357
+3:49 Bitcoin
+4:03 Inteligencia artificial
+4:12 Tus bots</description>
+<itunes:summary>El tiempo en tus cuatro ciudades, La Ceiba (María Corina pide fecha para las presidenciales, los indultos selectivos y el comentario de Ramón Muchacho), Málaga (incendio en Héroe de Sostoa, AVE restablecido y deuda municipal), Bitcoin e IA sin número nuevo, y tus pendientes para mañana.
+
+Índice:
+0:00 El tiempo
+0:31 La Ceiba
+0:31 María Corina pide fecha para las presidenciales
+0:55 Indultos selectivos y los que quedaron fuera
+1:52 Economía, Cuba y el mundo
+2:30 El comentario de La Ceiba
+3:03 Málaga
+3:04 Incendio en Héroe de Sostoa
+3:18 AVE, deuda municipal y accidente en la A-357
+3:49 Bitcoin
+4:03 Inteligencia artificial
+4:12 Tus bots</itunes:summary>
+<pubDate>Sun, 20 Dec 2026 12:10:15 +0100</pubDate>
+<guid isPermaLink="false">resumen-diario-20261220</guid>
+<enclosure url="https://valeromarcos.github.io/ps-0z8020x467nnhia1/episodes/resumen-diario-20261220.mp3" length="1825645" type="audio/mpeg"/>
+<itunes:duration>00:05:04</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episode>18</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>Resumen diario — sábado 19 de diciembre de 2026</title>
 <description>Sábado 19 de diciembre: el tiempo en tus cuatro ciudades, La Ceiba (inmunidad soberana de Delcy Rodríguez en EE. UU., lista de 1.007 indultados en Gaceta Oficial y el comentario de Ramón Muchacho), Málaga (aviso amarillo por la borrasca Diane, Operación Norrington y freno inmobiliario), flujos de ETF de Bitcoin del jueves según Mando Minutes, apuntes de IA y tus pendientes de hoy.
