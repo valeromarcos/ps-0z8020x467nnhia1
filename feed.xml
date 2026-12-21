@@ -6,7 +6,7 @@
 <atom:link href="https://valeromarcos.github.io/ps-0z8020x467nnhia1/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Explicaciones en español sencillo, en formato de conversación, de videos y contenido técnico o complicado. Feed privado de Marcos.</description>
 <language>es</language>
-<lastBuildDate>Sun, 20 Dec 2026 12:10:15 +0100</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 12:05:57 +0100</lastBuildDate>
 <itunes:author>PodcastSimple</itunes:author>
 <itunes:summary>Explicaciones en español sencillo, en formato de conversación, de videos y contenido técnico o complicado. Feed privado de Marcos.</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,46 @@
 <itunes:image href="https://valeromarcos.github.io/ps-0z8020x467nnhia1/cover.jpg"/>
 <itunes:category text="Technology"/>
 <image><url>https://valeromarcos.github.io/ps-0z8020x467nnhia1/cover.jpg</url><title>PodcastSimple de Marcos</title><link>https://valeromarcos.github.io/ps-0z8020x467nnhia1/feed.xml</link></image>
+<item>
+<title>Resumen diario — lunes 21 de diciembre de 2026</title>
+<description>Resumen diario del lunes 21 de diciembre de 2026: el tiempo, La Ceiba (Figuera sobre presidenciales a finales de 2027, presos políticos, pensiones, petróleo y oro), Málaga (borrasca Diane, AVE y vivienda), Bitcoin, inteligencia artificial y tus bots.
+
+Índice:
+0:00 El tiempo
+0:30 La Ceiba
+0:30 Figuera: presidenciales a finales de 2027
+1:06 Presos políticos: piden una Navidad sin presos
+1:43 Pensiones, petróleo y oro
+2:21 El comentario de La Ceiba
+2:35 Málaga
+2:35 Borrasca Diane y aviso amarillo
+2:51 AVE, coche en la fuente y vivienda
+3:26 Bitcoin
+3:54 Inteligencia artificial
+4:02 Tus bots</description>
+<itunes:summary>Resumen diario del lunes 21 de diciembre de 2026: el tiempo, La Ceiba (Figuera sobre presidenciales a finales de 2027, presos políticos, pensiones, petróleo y oro), Málaga (borrasca Diane, AVE y vivienda), Bitcoin, inteligencia artificial y tus bots.
+
+Índice:
+0:00 El tiempo
+0:30 La Ceiba
+0:30 Figuera: presidenciales a finales de 2027
+1:06 Presos políticos: piden una Navidad sin presos
+1:43 Pensiones, petróleo y oro
+2:21 El comentario de La Ceiba
+2:35 Málaga
+2:35 Borrasca Diane y aviso amarillo
+2:51 AVE, coche en la fuente y vivienda
+3:26 Bitcoin
+3:54 Inteligencia artificial
+4:02 Tus bots</itunes:summary>
+<pubDate>Mon, 21 Dec 2026 12:05:57 +0100</pubDate>
+<guid isPermaLink="false">resumen-diario-20261221</guid>
+<enclosure url="https://valeromarcos.github.io/ps-0z8020x467nnhia1/episodes/resumen-diario-20261221.mp3" length="1736752" type="audio/mpeg"/>
+<itunes:duration>00:04:49</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episode>19</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>Resumen diario — domingo 20 de diciembre de 2026</title>
 <description>El tiempo en tus cuatro ciudades, La Ceiba (María Corina pide fecha para las presidenciales, los indultos selectivos y el comentario de Ramón Muchacho), Málaga (incendio en Héroe de Sostoa, AVE restablecido y deuda municipal), Bitcoin e IA sin número nuevo, y tus pendientes para mañana.
