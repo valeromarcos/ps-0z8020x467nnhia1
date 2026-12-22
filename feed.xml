@@ -6,7 +6,7 @@
 <atom:link href="https://valeromarcos.github.io/ps-0z8020x467nnhia1/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Explicaciones en español sencillo, en formato de conversación, de videos y contenido técnico o complicado. Feed privado de Marcos.</description>
 <language>es</language>
-<lastBuildDate>Tue, 22 Dec 2026 06:35:23 +0100</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 12:10:03 +0100</lastBuildDate>
 <itunes:author>PodcastSimple</itunes:author>
 <itunes:summary>Explicaciones en español sencillo, en formato de conversación, de videos y contenido técnico o complicado. Feed privado de Marcos.</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,44 @@
 <itunes:image href="https://valeromarcos.github.io/ps-0z8020x467nnhia1/cover.jpg"/>
 <itunes:category text="Technology"/>
 <image><url>https://valeromarcos.github.io/ps-0z8020x467nnhia1/cover.jpg</url><title>PodcastSimple de Marcos</title><link>https://valeromarcos.github.io/ps-0z8020x467nnhia1/feed.xml</link></image>
+<item>
+<title>Resumen diario — martes 22 de diciembre de 2026</title>
+<description>Resumen diario del martes 22 de diciembre de 2026: el tiempo, La Ceiba (OEA ofrece ayuda para elecciones y Foro Penal reporta que quedan 94 presos políticos), Málaga (incendio en el polígono Santa Teresa, tercer fuego en el mismo piso, mercadillo y casetas de obra), Bitcoin, inteligencia artificial y tus bots.
+
+Índice:
+0:00 El tiempo
+0:28 La Ceiba
+0:28 OEA ofrece ayuda para elecciones
+0:57 Foro Penal: quedan 94 presos políticos
+1:14 Málaga
+1:15 Incendio en el polígono Santa Teresa
+1:26 Tercer fuego en el mismo piso
+1:33 Mercadillo y casetas de obra
+1:46 Bitcoin
+2:16 Inteligencia artificial
+2:23 Tus bots</description>
+<itunes:summary>Resumen diario del martes 22 de diciembre de 2026: el tiempo, La Ceiba (OEA ofrece ayuda para elecciones y Foro Penal reporta que quedan 94 presos políticos), Málaga (incendio en el polígono Santa Teresa, tercer fuego en el mismo piso, mercadillo y casetas de obra), Bitcoin, inteligencia artificial y tus bots.
+
+Índice:
+0:00 El tiempo
+0:28 La Ceiba
+0:28 OEA ofrece ayuda para elecciones
+0:57 Foro Penal: quedan 94 presos políticos
+1:14 Málaga
+1:15 Incendio en el polígono Santa Teresa
+1:26 Tercer fuego en el mismo piso
+1:33 Mercadillo y casetas de obra
+1:46 Bitcoin
+2:16 Inteligencia artificial
+2:23 Tus bots</itunes:summary>
+<pubDate>Tue, 22 Dec 2026 12:10:03 +0100</pubDate>
+<guid isPermaLink="false">resumen-diario-20261222</guid>
+<enclosure url="https://valeromarcos.github.io/ps-0z8020x467nnhia1/episodes/resumen-diario-20261222.mp3" length="1010046" type="audio/mpeg"/>
+<itunes:duration>00:02:48</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episode>22</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>Arthur Hayes: el pánico que llevaría a Bitcoin al millón de dólares</title>
 <description>Explicación completa en español de la entrevista de Kyle Chassé a Arthur Hayes (18 de diciembre de 2026): por qué volvió a comprar tras vender en octubre, la ventana de liquidez hasta marzo (RMP de la Fed, techo de deuda y Cuenta General del Tesoro), el FUD cuántico, la revalorización del oro, su cartera de tres bloques, sus cuatro apuestas en altcoins (Zcash, Hyperliquid, Ethena y Uniswap), las señales que vigila cada mañana (NASDAQ, oro y dólar), el avance de Flop Labs con agentes de IA y por qué cree que un desplome de la IA es lo que desataría la impresión de dinero hacia el millón de dólares en Bitcoin.</description>
