@@ -6,7 +6,7 @@
 <atom:link href="https://valeromarcos.github.io/ps-0z8020x467nnhia1/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Explicaciones en español sencillo, en formato de conversación, de videos y contenido técnico o complicado. Feed privado de Marcos.</description>
 <language>es</language>
-<lastBuildDate>Mon, 21 Dec 2026 13:09:40 +0100</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 06:35:23 +0100</lastBuildDate>
 <itunes:author>PodcastSimple</itunes:author>
 <itunes:summary>Explicaciones en español sencillo, en formato de conversación, de videos y contenido técnico o complicado. Feed privado de Marcos.</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,18 @@
 <itunes:image href="https://valeromarcos.github.io/ps-0z8020x467nnhia1/cover.jpg"/>
 <itunes:category text="Technology"/>
 <image><url>https://valeromarcos.github.io/ps-0z8020x467nnhia1/cover.jpg</url><title>PodcastSimple de Marcos</title><link>https://valeromarcos.github.io/ps-0z8020x467nnhia1/feed.xml</link></image>
+<item>
+<title>Arthur Hayes: el pánico que llevaría a Bitcoin al millón de dólares</title>
+<description>Explicación completa en español de la entrevista de Kyle Chassé a Arthur Hayes (18 de diciembre de 2026): por qué volvió a comprar tras vender en octubre, la ventana de liquidez hasta marzo (RMP de la Fed, techo de deuda y Cuenta General del Tesoro), el FUD cuántico, la revalorización del oro, su cartera de tres bloques, sus cuatro apuestas en altcoins (Zcash, Hyperliquid, Ethena y Uniswap), las señales que vigila cada mañana (NASDAQ, oro y dólar), el avance de Flop Labs con agentes de IA y por qué cree que un desplome de la IA es lo que desataría la impresión de dinero hacia el millón de dólares en Bitcoin.</description>
+<itunes:summary>Explicación completa en español de la entrevista de Kyle Chassé a Arthur Hayes (18 de diciembre de 2026): por qué volvió a comprar tras vender en octubre, la ventana de liquidez hasta marzo (RMP de la Fed, techo de deuda y Cuenta General del Tesoro), el FUD cuántico, la revalorización del oro, su cartera de tres bloques, sus cuatro apuestas en altcoins (Zcash, Hyperliquid, Ethena y Uniswap), las señales que vigila cada mañana (NASDAQ, oro y dólar), el avance de Flop Labs con agentes de IA y por qué cree que un desplome de la IA es lo que desataría la impresión de dinero hacia el millón de dólares en Bitcoin.</itunes:summary>
+<pubDate>Tue, 22 Dec 2026 06:35:23 +0100</pubDate>
+<guid isPermaLink="false">WEm0zFHhLR8</guid>
+<enclosure url="https://valeromarcos.github.io/ps-0z8020x467nnhia1/episodes/WEm0zFHhLR8.mp3" length="17037548" type="audio/mpeg"/>
+<itunes:duration>00:35:30</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episode>21</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>Diamandis: tu próxima carrera empieza a los 65 — los años dorados, reimaginados</title>
 <description>Ana y Carlos repasan el artículo de Metatrends de Peter H. Diamandis (17 de diciembre de 2026). Cuentan de dónde salió la edad de jubilación de 65 años (Bismarck en 1889 y la Seguridad Social de EE. UU. en 1935). Explican la diferencia entre años de vida y años de vida sana: EE. UU. tiene una brecha de 12,4 años, así que la salud se acaba hacia los 66. También hablan de la velocidad de escape de la longevidad según Ray Kurzweil, del XPRIZE Healthspan de 101 millones de dólares, de la reprogramación epigenética (ER-100 de Life Biosciences y NewLimit) y de cómo la IA y los robots convierten los 65 en el comienzo de una nueva etapa. Todo explicado en español sencillo.</description>
