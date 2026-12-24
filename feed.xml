@@ -6,7 +6,7 @@
 <atom:link href="https://valeromarcos.github.io/ps-0z8020x467nnhia1/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Explicaciones en español sencillo, en formato de conversación, de videos y contenido técnico o complicado. Feed privado de Marcos.</description>
 <language>es</language>
-<lastBuildDate>Wed, 23 Dec 2026 12:07:21 +0100</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 12:07:00 +0100</lastBuildDate>
 <itunes:author>PodcastSimple</itunes:author>
 <itunes:summary>Explicaciones en español sencillo, en formato de conversación, de videos y contenido técnico o complicado. Feed privado de Marcos.</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,42 @@
 <itunes:image href="https://valeromarcos.github.io/ps-0z8020x467nnhia1/cover.jpg"/>
 <itunes:category text="Technology"/>
 <image><url>https://valeromarcos.github.io/ps-0z8020x467nnhia1/cover.jpg</url><title>PodcastSimple de Marcos</title><link>https://valeromarcos.github.io/ps-0z8020x467nnhia1/feed.xml</link></image>
+<item>
+<title>Resumen diario — Jueves 24 de diciembre de 2026</title>
+<description>Resumen diario del jueves 24 de diciembre de 2026: el tiempo en tus cuatro ciudades, La Ceiba de Nochebuena, noticias de Málaga (Auditorio, Los Asperones y horarios navideños) y tus pendientes de hoy.
+
+Índice:
+0:00 El tiempo
+0:37 La Ceiba: presos políticos en Nochebuena
+1:05 La Ceiba: control de EE. UU. y declaraciones de Trump
+1:30 La Ceiba: terremotos en La Guaira, economía y visados UE
+2:04 Málaga: Auditorio de la Música y Los Asperones
+2:23 Málaga: polémica por plazas en la UMA
+2:36 Málaga: horarios de Nochebuena y farmacias de guardia
+2:52 Bitcoin: sin número nuevo de Mando Minutes
+2:59 IA: sin número nuevo de The Innermost Loop
+3:08 Tus bots y pendientes de hoy</description>
+<itunes:summary>Resumen diario del jueves 24 de diciembre de 2026: el tiempo en tus cuatro ciudades, La Ceiba de Nochebuena, noticias de Málaga (Auditorio, Los Asperones y horarios navideños) y tus pendientes de hoy.
+
+Índice:
+0:00 El tiempo
+0:37 La Ceiba: presos políticos en Nochebuena
+1:05 La Ceiba: control de EE. UU. y declaraciones de Trump
+1:30 La Ceiba: terremotos en La Guaira, economía y visados UE
+2:04 Málaga: Auditorio de la Música y Los Asperones
+2:23 Málaga: polémica por plazas en la UMA
+2:36 Málaga: horarios de Nochebuena y farmacias de guardia
+2:52 Bitcoin: sin número nuevo de Mando Minutes
+2:59 IA: sin número nuevo de The Innermost Loop
+3:08 Tus bots y pendientes de hoy</itunes:summary>
+<pubDate>Thu, 24 Dec 2026 12:07:00 +0100</pubDate>
+<guid isPermaLink="false">resumen-diario-20261224</guid>
+<enclosure url="https://valeromarcos.github.io/ps-0z8020x467nnhia1/episodes/resumen-diario-20261224.mp3" length="3569135" type="audio/mpeg"/>
+<itunes:duration>00:03:43</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episode>24</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>Resumen diario — miércoles 23 de diciembre de 2026</title>
 <description>Resumen diario del miércoles 23 de diciembre de 2026: el tiempo, La Ceiba (presos políticos y petición de la CEV, transición, EE. UU., oro, energía, ahorro eléctrico y panorama en España), Málaga (terremoto en Granada sentido en Málaga, retirada de casi 5.000 juguetes peligrosos, pleno municipal, vivienda protegida y Clínico), Bitcoin (flujos de ETF del martes 22 y repunte de BTC), inteligencia artificial y tus bots.
