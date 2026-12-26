@@ -6,7 +6,7 @@
 <atom:link href="https://valeromarcos.github.io/ps-0z8020x467nnhia1/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Explicaciones en español sencillo, en formato de conversación, de videos y contenido técnico o complicado. Feed privado de Marcos.</description>
 <language>es</language>
-<lastBuildDate>Fri, 25 Dec 2026 19:20:51 +0100</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 12:11:17 +0100</lastBuildDate>
 <itunes:author>PodcastSimple</itunes:author>
 <itunes:summary>Explicaciones en español sencillo, en formato de conversación, de videos y contenido técnico o complicado. Feed privado de Marcos.</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,44 @@
 <itunes:image href="https://valeromarcos.github.io/ps-0z8020x467nnhia1/cover.jpg"/>
 <itunes:category text="Technology"/>
 <image><url>https://valeromarcos.github.io/ps-0z8020x467nnhia1/cover.jpg</url><title>PodcastSimple de Marcos</title><link>https://valeromarcos.github.io/ps-0z8020x467nnhia1/feed.xml</link></image>
+<item>
+<title>Resumen diario — sábado 26 de diciembre de 2026</title>
+<description>Resumen diario del sábado 26 de diciembre: el tiempo en tus cuatro ciudades, La Ceiba con protestas de familiares de presos políticos y el debate sobre las cifras del terremoto de junio, noticias de Málaga, actualización sin números nuevos de Mando Minutes ni The Innermost Loop, y el cierre con tus pendientes.
+
+Índice:
+0:00 El tiempo
+0:36 La Ceiba: presos políticos y protesta en Fiscalía
+1:06 La Ceiba: Delcy Rodríguez y los conciertos de Shakira
+1:30 La Ceiba: apagones, El Súper Niño y tensión en Cuba
+1:50 La Ceiba: brecha en las cifras del terremoto de junio
+2:12 Málaga: auge exportador récord en 2026
+2:27 Málaga: campo de rugby en Teatinos y balance del Málaga CF
+2:43 Málaga: niño hallado en Mijas y condena por cocaína en el puerto
+3:04 Bitcoin: sin nuevo número de Mando Minutes
+3:16 IA: sin nuevo número de The Innermost Loop
+3:24 Tus bots y pendientes con Mardita</description>
+<itunes:summary>Resumen diario del sábado 26 de diciembre: el tiempo en tus cuatro ciudades, La Ceiba con protestas de familiares de presos políticos y el debate sobre las cifras del terremoto de junio, noticias de Málaga, actualización sin números nuevos de Mando Minutes ni The Innermost Loop, y el cierre con tus pendientes.
+
+Índice:
+0:00 El tiempo
+0:36 La Ceiba: presos políticos y protesta en Fiscalía
+1:06 La Ceiba: Delcy Rodríguez y los conciertos de Shakira
+1:30 La Ceiba: apagones, El Súper Niño y tensión en Cuba
+1:50 La Ceiba: brecha en las cifras del terremoto de junio
+2:12 Málaga: auge exportador récord en 2026
+2:27 Málaga: campo de rugby en Teatinos y balance del Málaga CF
+2:43 Málaga: niño hallado en Mijas y condena por cocaína en el puerto
+3:04 Bitcoin: sin nuevo número de Mando Minutes
+3:16 IA: sin nuevo número de The Innermost Loop
+3:24 Tus bots y pendientes con Mardita</itunes:summary>
+<pubDate>Sat, 26 Dec 2026 12:11:17 +0100</pubDate>
+<guid isPermaLink="false">resumen-diario-20261226</guid>
+<enclosure url="https://valeromarcos.github.io/ps-0z8020x467nnhia1/episodes/resumen-diario-20261226.mp3" length="1414153" type="audio/mpeg"/>
+<itunes:duration>00:03:55</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episode>28</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>Gemini 4 Neon a fondo: cómo sacar todo el partido a Antigravity y al ecosistema de Google</title>
 <description>Explicación completa en español, en conversación entre Ana y Carlos, de un video de Machina (@EXM7777) recomendado por Rachel (@RachelRifx) en X. Muestra cómo aprovechar Gemini 4 Neon dentro de Antigravity y T3 Code con un sistema que busca restaurantes, bares y hoteles en Nueva York, rehace sus webs con Nano Banana 3 y Veo 3.1 y les escribe en frío. Repasa qué modelo y nivel usar en cada tarea, los planes Pro y Ultra, un archivo agents.md corto con cinco habilidades, el método de Matt Pocock, Apify Maps, el navegador Ardia, Firecrawl Local, el modelo de decisión de Gemini para filtrar clientes, el comando /swarm y la comparación entre modelos de distintos proveedores.</description>
