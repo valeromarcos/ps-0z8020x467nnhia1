@@ -6,7 +6,7 @@
 <atom:link href="https://valeromarcos.github.io/ps-0z8020x467nnhia1/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Explicaciones en español sencillo, en formato de conversación, de videos y contenido técnico o complicado. Feed privado de Marcos.</description>
 <language>es</language>
-<lastBuildDate>Sat, 26 Dec 2026 12:11:17 +0100</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 12:12:42 +0100</lastBuildDate>
 <itunes:author>PodcastSimple</itunes:author>
 <itunes:summary>Explicaciones en español sencillo, en formato de conversación, de videos y contenido técnico o complicado. Feed privado de Marcos.</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,44 @@
 <itunes:image href="https://valeromarcos.github.io/ps-0z8020x467nnhia1/cover.jpg"/>
 <itunes:category text="Technology"/>
 <image><url>https://valeromarcos.github.io/ps-0z8020x467nnhia1/cover.jpg</url><title>PodcastSimple de Marcos</title><link>https://valeromarcos.github.io/ps-0z8020x467nnhia1/feed.xml</link></image>
+<item>
+<title>Resumen diario — domingo 27 de diciembre de 2026</title>
+<description>Arrestan en Florida a un socio de Alex Saab, Transparencia Electoral ve presidenciales en octubre de 2027, y en Málaga Carlos Conde habla de la tasa de basura, las multas de la ZBE y El Palo sin coches. Hoy no salió nada nuevo de Mando Minutes ni de The Innermost Loop.
+
+Índice:
+0:00 El tiempo
+0:34 La Ceiba: arrestan en Florida a socio de Alex Saab
+1:02 La Ceiba: elecciones en octubre de 2027 y presos políticos
+1:42 La Ceiba: viviendas, teleférico y Costabella
+1:57 La Ceiba: tensión con Cuba y béisbol
+2:15 Málaga: tasa de basura, multas de la ZBE y El Palo
+2:31 Málaga: resort oculto al seguro en Casares
+2:42 Málaga: Verdiales el lunes y Marbella crece
+3:05 Bitcoin: sin nuevo número de Mando Minutes
+3:14 IA: sin nuevo número de The Innermost Loop
+3:22 Tus bots y pendientes con Mardita</description>
+<itunes:summary>Arrestan en Florida a un socio de Alex Saab, Transparencia Electoral ve presidenciales en octubre de 2027, y en Málaga Carlos Conde habla de la tasa de basura, las multas de la ZBE y El Palo sin coches. Hoy no salió nada nuevo de Mando Minutes ni de The Innermost Loop.
+
+Índice:
+0:00 El tiempo
+0:34 La Ceiba: arrestan en Florida a socio de Alex Saab
+1:02 La Ceiba: elecciones en octubre de 2027 y presos políticos
+1:42 La Ceiba: viviendas, teleférico y Costabella
+1:57 La Ceiba: tensión con Cuba y béisbol
+2:15 Málaga: tasa de basura, multas de la ZBE y El Palo
+2:31 Málaga: resort oculto al seguro en Casares
+2:42 Málaga: Verdiales el lunes y Marbella crece
+3:05 Bitcoin: sin nuevo número de Mando Minutes
+3:14 IA: sin nuevo número de The Innermost Loop
+3:22 Tus bots y pendientes con Mardita</itunes:summary>
+<pubDate>Sun, 27 Dec 2026 12:12:42 +0100</pubDate>
+<guid isPermaLink="false">resumen-diario-20261227</guid>
+<enclosure url="https://valeromarcos.github.io/ps-0z8020x467nnhia1/episodes/resumen-diario-20261227.mp3" length="1368424" type="audio/mpeg"/>
+<itunes:duration>00:03:48</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episode>29</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>Resumen diario — sábado 26 de diciembre de 2026</title>
 <description>Resumen diario del sábado 26 de diciembre: el tiempo en tus cuatro ciudades, La Ceiba con protestas de familiares de presos políticos y el debate sobre las cifras del terremoto de junio, noticias de Málaga, actualización sin números nuevos de Mando Minutes ni The Innermost Loop, y el cierre con tus pendientes.
