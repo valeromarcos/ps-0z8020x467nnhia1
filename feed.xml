@@ -6,7 +6,7 @@
 <atom:link href="https://valeromarcos.github.io/ps-0z8020x467nnhia1/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Explicaciones en español sencillo, en formato de conversación, de videos y contenido técnico o complicado. Feed privado de Marcos.</description>
 <language>es</language>
-<lastBuildDate>Thu, 31 Dec 2026 12:06:08 +0100</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 12:06:31 +0100</lastBuildDate>
 <itunes:author>PodcastSimple</itunes:author>
 <itunes:summary>Explicaciones en español sencillo, en formato de conversación, de videos y contenido técnico o complicado. Feed privado de Marcos.</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,52 @@
 <itunes:image href="https://valeromarcos.github.io/ps-0z8020x467nnhia1/cover.jpg"/>
 <itunes:category text="Technology"/>
 <image><url>https://valeromarcos.github.io/ps-0z8020x467nnhia1/cover.jpg</url><title>PodcastSimple de Marcos</title><link>https://valeromarcos.github.io/ps-0z8020x467nnhia1/feed.xml</link></image>
+<item>
+<title>Resumen diario — viernes 1 de enero de 2027</title>
+<description>González Urrutia pide elecciones en 2027, El País revela que Maduro iba a destituir a Delcy, récord del Muelle Uno y suben los peajes en Málaga.
+
+Índice:
+0:00 El tiempo
+0:36 La Ceiba: Venezuela espera elecciones en 2027
+0:58 La Ceiba: Maduro iba a destituir a Delcy
+1:18 La Ceiba: TSJ, presos y huelga en Yare
+1:33 La Ceiba: dólar, pasaje y Maiquetía
+1:51 La Ceiba: Cuba tras el ataque de EE. UU.
+2:05 La Ceiba: mercados y aranceles
+2:37 Málaga
+2:42 Málaga: mensaje de De la Torre y Muelle Uno
+2:59 Málaga: 500 kilos de cocaína en el puerto
+3:09 Málaga: peajes, carreteras y autobuses
+3:38 Málaga: cabalgatas y cortes de tráfico
+3:45 Bitcoin: sin número nuevo de Mando Minutes
+3:59 IA: sin número nuevo de The Innermost Loop
+4:15 Tus bots y pendientes</description>
+<itunes:summary>González Urrutia pide elecciones en 2027, El País revela que Maduro iba a destituir a Delcy, récord del Muelle Uno y suben los peajes en Málaga.
+
+Índice:
+0:00 El tiempo
+0:36 La Ceiba: Venezuela espera elecciones en 2027
+0:58 La Ceiba: Maduro iba a destituir a Delcy
+1:18 La Ceiba: TSJ, presos y huelga en Yare
+1:33 La Ceiba: dólar, pasaje y Maiquetía
+1:51 La Ceiba: Cuba tras el ataque de EE. UU.
+2:05 La Ceiba: mercados y aranceles
+2:37 Málaga
+2:42 Málaga: mensaje de De la Torre y Muelle Uno
+2:59 Málaga: 500 kilos de cocaína en el puerto
+3:09 Málaga: peajes, carreteras y autobuses
+3:38 Málaga: cabalgatas y cortes de tráfico
+3:45 Bitcoin: sin número nuevo de Mando Minutes
+3:59 IA: sin número nuevo de The Innermost Loop
+4:15 Tus bots y pendientes</itunes:summary>
+<pubDate>Fri, 01 Jan 2027 12:06:31 +0100</pubDate>
+<guid isPermaLink="false">resumen-diario-20270101</guid>
+<enclosure url="https://valeromarcos.github.io/ps-0z8020x467nnhia1/episodes/resumen-diario-20270101.mp3" length="1647665" type="audio/mpeg"/>
+<itunes:duration>00:04:34</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episode>34</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>Resumen diario — jueves 31 de diciembre de 2026</title>
 <description>La Ceiba cierra el año sin nuevo TSJ (CAF presta 2.400 M$, dólar BCV en Bs. 950,77), en Málaga hay casi 2 millones de ciberataques al día y los virus de invierno suben un 70 %; no hay número nuevo de Mando Minutes ni de The Innermost Loop.
